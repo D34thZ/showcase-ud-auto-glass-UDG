@@ -58,9 +58,22 @@
  🔷 การปรับปรุง UI/UX (Total UI/UX Overhaul)
  ออกแบบและเขียนโค้ดหน้าเว็บใหม่ทั้งหมดทุกหน้า เพื่อให้สอดคล้องกับ Branding สมัยใหม่ และมอบประสบการณ์ที่ดีที่สุดให้กับผู้ใช้งาน
 
-![รูปตัวอย่างหน้าจอ Home Page](screenshots/hero-desktop.jpg)
-![รูปตัวอย่างหน้าจอ Dashboard](screenshots/dashboard-branch.jpg)
+
+### หน้าเว็บไซต์หลักตัวเก่า
 ![รูปตัวอย่างหน้าจอ UI/UX เดิม](screenshots/ui-ux-comparison.jpg)
+
+### หน้าเว็บไซต์หลัก
+![หน้า Home Desktop](screenshots/home-desktop.jpg)
+![หน้า Home Mobile](screenshots/home-mobile.jpg)
+
+### ระบบการจอง (Booking Flow)
+![เลือกบริการ](screenshots/booking-step1-service.jpg)
+![กรอกรายละเอียดการจอง](screenshots/booking-step2-calendar.jpg)
+
+### ระบบหลังบ้าน (Dashboard)
+![หน้า Login](screenshots/dashboard-login.jpg)
+![หน้า Dashboard พนักงานสาขา](screenshots/dashboard-branch.jpg)
+![หน้า Dashboard Super Admin](screenshots/dashboard-admin.jpg)
 
 
 ---
